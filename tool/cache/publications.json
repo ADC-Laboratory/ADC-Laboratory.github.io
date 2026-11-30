@@ -45,6 +45,36 @@
     "source_type": "repository"
   },
   {
+    "title": "Mind Your Entropy: From Maximum Entropy to Trajectory Entropy-Constrained RL",
+    "authors": "G. Zhan, L. Wang, P. Wang, F. Zhang, <b>J. Duan</b>, M. Tomizuka, S. E. Li",
+    "venue": "International Conference on Machine Learning",
+    "year": 2026,
+    "url": "https://doi.org/10.48550/arxiv.2511.11592",
+    "pub_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhan26d/zhan26d.pdf",
+    "category": "",
+    "oa_id": "W4416349077",
+    "is_preprint": false,
+    "doi": "https://doi.org/10.48550/arxiv.2511.11592",
+    "arxiv_id": "2511.11592",
+    "work_type": "conference-paper",
+    "source_type": "conference"
+  },
+  {
+    "title": "Taming Aleatoric Impulse in Off-Policy Reinforcement Learning",
+    "authors": "Z. Yu, G. Zhan, Y. Guan, <b>J. Duan</b>, L. Tao, S. E. Li",
+    "venue": "International Conference on Machine Learning",
+    "year": 2026,
+    "url": "https://openalex.org/W7238665633",
+    "pub_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bo/yu26bo.pdf",
+    "category": "",
+    "oa_id": "W7238665633",
+    "is_preprint": false,
+    "doi": null,
+    "arxiv_id": null,
+    "work_type": "conference-paper",
+    "source_type": "conference"
+  },
+  {
     "title": "Past, Future, All at Once: Mitigating Stability-Plasticity Dilemma via Post-hoc JANUS Rectification",
     "authors": "Z. Zheng, L. Tao, Y. Guan, W. Xiong, K. Sheng, B. Zhang, <b>J. Duan</b>, K. Li, Y. Guan, S. E. Li",
     "venue": "arXiv preprint arXiv:arxiv.2609.19985",
@@ -105,6 +135,21 @@
     "source_type": "journal"
   },
   {
+    "title": "FastDSAC: Enhancing Policy Plasticity via Constrained Exploration for Scalable Humanoid Locomotion",
+    "authors": "G. Lu, Y. Dun, Y. Zhou, L. Tao, <b>J. Duan</b>, J. Li, G. Li",
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/iros61738.2026.11777557",
+    "pub_url": "https://arxiv.org/pdf/2606.31691",
+    "category": "",
+    "oa_id": "W7166819629",
+    "is_preprint": false,
+    "doi": "https://doi.org/10.1109/iros61738.2026.11777557",
+    "arxiv_id": "2606.31691",
+    "work_type": "conference-paper",
+    "source_type": "conference"
+  },
+  {
     "title": "MonitorVLM-v2: A Deployed Vision-Language Framework for Real-Time Safety Violation Detection",
     "authors": "J. Wu, S. Wu, Y. Ma, L. Zheng, <b>J. Duan</b>",
     "venue": "arXiv preprint arXiv:2608.00975",
@@ -133,21 +178,6 @@
     "arxiv_id": null,
     "work_type": "article",
     "source_type": "journal"
-  },
-  {
-    "title": "FastDSAC: Enhancing Policy Plasticity via Constrained Exploration for Scalable Humanoid Locomotion",
-    "authors": "G. Lu, Y. Dun, Y. Zhou, L. Tao, <b>J. Duan</b>, J. Li, G. Li",
-    "venue": "arXiv preprint arXiv:arxiv.2606.31691",
-    "year": 2026,
-    "url": "https://doi.org/10.48550/arxiv.2606.31691",
-    "pub_url": "https://arxiv.org/pdf/2606.31691",
-    "category": "",
-    "oa_id": "W7166819629",
-    "is_preprint": true,
-    "doi": "https://doi.org/10.48550/arxiv.2606.31691",
-    "arxiv_id": "2606.31691",
-    "work_type": "preprint",
-    "source_type": "repository"
   },
   {
     "title": "Real-time distributed predictive control of connected vehicles by neural approximation",
@@ -315,6 +345,21 @@
     "source_type": "journal"
   },
   {
+    "title": "Refined distributional soft actor-critic approach for optimal energy management in hybrid mining trucks",
+    "authors": "X. Zhao, 文. 芮, M. Liu, <b>J. Duan</b>, L. Zheng, N. L. Azad",
+    "venue": "Journal of Industrial and Management Optimization",
+    "year": 2026,
+    "url": "https://doi.org/10.3934/jimo.2026224",
+    "pub_url": "https://www.aimspress.com/aimspress-data/jimo/2026/12/PDF/jimo-22-12-224.pdf",
+    "category": "",
+    "oa_id": "W7238202011",
+    "is_preprint": false,
+    "doi": "https://doi.org/10.3934/jimo.2026224",
+    "arxiv_id": null,
+    "work_type": "article",
+    "source_type": "journal"
+  },
+  {
     "title": "Predictive Lagrangian Optimization for Constrained Reinforcement Learning",
     "authors": "T. Zhang, P. Yuan, G. Zhan, Z. Lin, Y. Lyu, Z. Qin, <b>J. Duan</b>, L. Zhang, S. E. Li",
     "venue": "IEEE Conference on Decision and Control (CDC)",
@@ -345,21 +390,6 @@
     "source_type": "conference"
   },
   {
-    "title": "Mind Your Entropy: From Maximum Entropy to Trajectory Entropy-Constrained RL",
-    "authors": "G. Zhan, L. Wang, P. Wang, F. Zhang, <b>J. Duan</b>, M. Tomizuka, S. E. Li",
-    "venue": "arXiv preprint arXiv:arxiv.2511.11592",
-    "year": 2025,
-    "url": "https://doi.org/10.48550/arxiv.2511.11592",
-    "pub_url": "https://arxiv.org/pdf/2511.11592",
-    "category": "",
-    "oa_id": "W4416349077",
-    "is_preprint": true,
-    "doi": "https://doi.org/10.48550/arxiv.2511.11592",
-    "arxiv_id": "2511.11592",
-    "work_type": "preprint",
-    "source_type": "repository"
-  },
-  {
     "title": "Generative Reinforcement Learning for Multimodal Trajectory Planning in Autonomous Driving",
     "authors": "W. Zou, L. Tao, Y. Wang, X. Zhang, B. Shuai, <b>J. Duan</b>, S. E. Li",
     "venue": "CAA International Conference on Vehicular Control and Intelligence (CVCI)",
@@ -370,6 +400,21 @@
     "oa_id": "W7125920477",
     "is_preprint": false,
     "doi": "https://doi.org/10.1109/cvci66304.2025.11348183",
+    "arxiv_id": null,
+    "work_type": "conference-paper",
+    "source_type": "conference"
+  },
+  {
+    "title": "LipsNet++: Unifying Filter and Controller into a Policy Network",
+    "authors": "X. Song, L. Chen, T. Liu, W. Wang, Y. Wang, S. Qin, Y. Ma, <b>J. Duan</b>, S. E. Li",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "url": "https://openalex.org/W7238705601",
+    "pub_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/song25a/song25a.pdf",
+    "category": "",
+    "oa_id": "W7238705601",
+    "is_preprint": false,
+    "doi": null,
     "arxiv_id": null,
     "work_type": "conference-paper",
     "source_type": "conference"
@@ -705,6 +750,21 @@
     "source_type": "journal"
   },
   {
+    "title": "Feasible Reachable Policy Iteration",
+    "authors": "S. Qin, Y. Yang, Y. Mu, J. Li, W. Zou, <b>J. Duan</b>, S. E. Li",
+    "venue": "International Conference on Machine Learning",
+    "year": 2024,
+    "url": "https://openalex.org/W7238571865",
+    "pub_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/qin24d/qin24d.pdf",
+    "category": "",
+    "oa_id": "W7238571865",
+    "is_preprint": false,
+    "doi": null,
+    "arxiv_id": null,
+    "work_type": "conference-paper",
+    "source_type": "conference"
+  },
+  {
     "title": "Enhance Sample Efficiency and Robustness of End-to-End Urban Autonomous Driving via Semantic Masked World Model",
     "authors": "Z. Gao, Y. Mu, C. Chen, <b>J. Duan</b>, P. Luo, Y. Lu, S. E. Li",
     "venue": "IEEE Transactions on Intelligent Transportation Systems",
@@ -866,6 +926,21 @@
     "is_preprint": false,
     "doi": "https://doi.org/10.1109/icus58632.2023.10318393",
     "arxiv_id": "2312.01836",
+    "work_type": "conference-paper",
+    "source_type": "conference"
+  },
+  {
+    "title": "LipsNet: A Smooth and Robust Neural Network with Adaptive Lipschitz Constant for High Accuracy Optimal Control",
+    "authors": "X. Song, <b>J. Duan</b>, W. Wang, S. E. Li, C. Chen, B. Cheng, B. Zhang, J. Wei, X. S. Wang",
+    "venue": "International Conference on Machine Learning",
+    "year": 2023,
+    "url": "https://openalex.org/W7238554685",
+    "pub_url": "https://proceedings.mlr.press/v202/song23b/song23b.pdf",
+    "category": "",
+    "oa_id": "W7238554685",
+    "is_preprint": false,
+    "doi": null,
+    "arxiv_id": null,
     "work_type": "conference-paper",
     "source_type": "conference"
   },
@@ -1520,7 +1595,7 @@
     "venue": "Journal of Advanced Transportation",
     "year": 2019,
     "url": "https://doi.org/10.1155/2019/4023970",
-    "pub_url": "http://downloads.hindawi.com/journals/jat/2019/4023970.pdf",
+    "pub_url": "https://downloads.hindawi.com/journals/jat/2019/4023970.pdf",
     "category": "",
     "oa_id": "W2919095742",
     "is_preprint": false,
