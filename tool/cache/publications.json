@@ -1,20 +1,5 @@
 [
   {
-    "title": "Reinforcement learning‐enhanced adaptive sliding mode controller for underground articulated vehicles trajectory tracking",
-    "authors": "H. Yan, Y. Ju, B. Yang, F. Ma, <b>J. Duan</b>, L. Zheng",
-    "venue": "Deep Underground Science and Engineering",
-    "year": 2026,
-    "url": "https://doi.org/10.1002/dug2.70131",
-    "pub_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/dug2.70131",
-    "category": "",
-    "oa_id": "W7225242123",
-    "is_preprint": false,
-    "doi": "https://doi.org/10.1002/dug2.70131",
-    "arxiv_id": null,
-    "work_type": "article",
-    "source_type": "journal"
-  },
-  {
     "title": "Safe integrated control of drill boom in hole-seeking task via reinforcement learning",
     "authors": "H. Yan, H. Xu, Y. Lyu, H. Wang, J. Wu, L. Gao, G. Li, F. Ma, <b>J. Duan</b>",
     "venue": "Underground Space",
@@ -25,6 +10,21 @@
     "oa_id": "W4405838356",
     "is_preprint": false,
     "doi": "https://doi.org/10.1016/j.undsp.2026.09.010",
+    "arxiv_id": null,
+    "work_type": "article",
+    "source_type": "journal"
+  },
+  {
+    "title": "Reinforcement learning‐enhanced adaptive sliding mode controller for underground articulated vehicles trajectory tracking",
+    "authors": "H. Yan, Y. Ju, B. Yang, F. Ma, <b>J. Duan</b>, L. Zheng",
+    "venue": "Deep Underground Science and Engineering",
+    "year": 2026,
+    "url": "https://doi.org/10.1002/dug2.70131",
+    "pub_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/dug2.70131",
+    "category": "",
+    "oa_id": "W7225242123",
+    "is_preprint": false,
+    "doi": "https://doi.org/10.1002/dug2.70131",
     "arxiv_id": null,
     "work_type": "article",
     "source_type": "journal"
@@ -420,6 +420,21 @@
     "source_type": "conference"
   },
   {
+    "title": "MonitorVLM:A Vision Language Framework for Safety Violation Detection in Mining Operations",
+    "authors": "J. Wu, S. Wu, Y. Ma, G. Yu, H. Xu, L. Zheng, <b>J. Duan</b>",
+    "venue": "arXiv preprint arXiv:arxiv.2510.03666",
+    "year": 2025,
+    "url": "https://doi.org/10.48550/arxiv.2510.03666",
+    "pub_url": "https://arxiv.org/pdf/2510.03666",
+    "category": "",
+    "oa_id": "W4414969781",
+    "is_preprint": true,
+    "doi": "https://doi.org/10.48550/arxiv.2510.03666",
+    "arxiv_id": "2510.03666",
+    "work_type": "preprint",
+    "source_type": "repository"
+  },
+  {
     "title": "Hierarchical MPC-based safe shared control for forward collision avoidance in collaborative driving",
     "authors": "H. Yan, Y. Qu, R. Li, W. Li, H. Chu, J. Zhao, G. Yu, F. Ma, S. E. Li, <b>J. Duan</b>",
     "venue": "Control Engineering Practice",
@@ -538,6 +553,21 @@
     "arxiv_id": null,
     "work_type": "article",
     "source_type": "journal"
+  },
+  {
+    "title": "Reinforcement Learning for Industrial Control: From Toolkit Development to Practical Applications",
+    "authors": "<b>J. Duan</b>, W. Wang, Y. Lyu, X. Zhang, X. Song, L. Xiao, S. E. Li",
+    "venue": "Elsevier eBooks",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/b978-0-443-14081-5.00026-x",
+    "pub_url": null,
+    "category": "",
+    "oa_id": "W4409059820",
+    "is_preprint": false,
+    "doi": "https://doi.org/10.1016/b978-0-443-14081-5.00026-x",
+    "arxiv_id": null,
+    "work_type": "reference-entry",
+    "source_type": "ebook platform"
   },
   {
     "title": "Feasible Policy Iteration With Guaranteed Safe Exploration",
@@ -660,6 +690,21 @@
     "source_type": "journal"
   },
   {
+    "title": "Data-Driven Safe Learning and Control with Safety Certificates",
+    "authors": "H. Ma, Y. Yang, W. Zou, G. Zhan, Z. Zheng, <b>J. Duan</b>, B. Shuai, C. Chen, S. E. Li",
+    "venue": "Elsevier eBooks",
+    "year": 2024,
+    "url": "https://doi.org/10.1016/b978-0-443-14081-5.00043-x",
+    "pub_url": null,
+    "category": "",
+    "oa_id": "W4404130614",
+    "is_preprint": false,
+    "doi": "https://doi.org/10.1016/b978-0-443-14081-5.00043-x",
+    "arxiv_id": null,
+    "work_type": "reference-entry",
+    "source_type": "ebook platform"
+  },
+  {
     "title": "Driving at Realistic Urban Intersections with Adversarial Reinforcement Learning",
     "authors": "Y. Ren, L. Tao, <b>J. Duan</b>, H. Li, B. Jiang, S. E. Li",
     "venue": "IEEE International Automated Vehicle Validation Conference (IAVVC)",
@@ -733,6 +778,21 @@
     "arxiv_id": null,
     "work_type": "article",
     "source_type": "journal"
+  },
+  {
+    "title": "Global Optimality of Single-Timescale Actor-Critic under Continuous State-Action Space: A Study on Linear Quadratic Regulator",
+    "authors": "X. Chen, <b>J. Duan</b>, L. Zhao",
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "year": 2024,
+    "url": "https://doi.org/10.24963/ijcai.2024/422",
+    "pub_url": "https://www.ijcai.org/proceedings/2024/0422.pdf",
+    "category": "",
+    "oa_id": "W4401024156",
+    "is_preprint": false,
+    "doi": "https://doi.org/10.24963/ijcai.2024/422",
+    "arxiv_id": "2505.01041",
+    "work_type": "conference-paper",
+    "source_type": "conference"
   },
   {
     "title": "Multi-Style Distributional Soft Actor-Critic: Learning a Unified Policy for Diverse Control Behaviors",
@@ -811,7 +871,7 @@
   },
   {
     "title": "Policy Bifurcation in Safe Reinforcement Learning",
-    "authors": "W. Zou, L. Yao, J. Li, Y. Yang, S. E. Li, <b>J. Duan</b>, X. Zhan, J. Liu, Y. Zhang, K. Li",
+    "authors": "W. Zou, Y. Lyu, J. Li, Y. Yang, S. E. Li, <b>J. Duan</b>, X. Zhan, J. Liu, Y. Zhang, K. Li",
     "venue": "arXiv preprint arXiv:arxiv.2403.12847",
     "year": 2024,
     "url": "https://doi.org/10.48550/arxiv.2403.12847",
@@ -1411,7 +1471,7 @@
   },
   {
     "title": "Approximate Optimal Filter for Linear Gaussian Time-invariant Systems",
-    "authors": "T. Kaiming, S. E. Li, Y. Yin, Y. Guan, <b>J. Duan</b>, W. Cao, J. Li",
+    "authors": "K. Tang, S. E. Li, Y. Yin, Y. Guan, <b>J. Duan</b>, W. Cao, J. Li",
     "venue": "arXiv preprint arXiv:arxiv.2103.05505",
     "year": 2021,
     "url": "https://doi.org/10.48550/arxiv.2103.05505",
@@ -1426,7 +1486,7 @@
   },
   {
     "title": "Decision-Making under On-Ramp merge Scenarios by Distributional Soft Actor-Critic Algorithm",
-    "authors": "K. Yiting, Y. Guan, <b>J. Duan</b>, S. E. Li, Q. Sun, B. Nie",
+    "authors": "Y. Kong, Y. Guan, <b>J. Duan</b>, S. E. Li, Q. Sun, B. Nie",
     "venue": "arXiv preprint arXiv:arxiv.2103.04535",
     "year": 2021,
     "url": "https://doi.org/10.48550/arxiv.2103.04535",
